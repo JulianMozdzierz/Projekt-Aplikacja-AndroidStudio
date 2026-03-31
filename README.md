@@ -1,0 +1,1 @@
+Dla zachownaia przejrzystości zdecydowałem na udostępnienie jedynie kodu źródłowego. Cała aplikacja została stworzona w środowisku Android Studio i posiada wiele grafik, dlatego nawet spakowana zajmuje zbyt dużo żeby udostępnić ją na GitHubie.
